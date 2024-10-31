@@ -19,6 +19,7 @@ android_app {
     overrides: ["Provision"],
 
     optimize: {
+        optimize: true,
         proguard_flags_files: ["proguard.flags"],
     },
 
