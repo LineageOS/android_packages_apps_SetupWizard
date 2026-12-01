@@ -6,7 +6,9 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Asistenti i Konfigurimit</string>
+    <string name="cancel">Anullo</string>
     <string name="next">Tjetra</string>
+    <string name="finish">Përfundo</string>
     <string name="skip">Kapërce</string>
     <string name="start">Fillo</string>
     <string name="done">U krye</string>
@@ -16,8 +18,12 @@
     <string name="setup_managed_profile_welcome_message">Konfiguro profilin tënd të punës</string>
     <string name="emergency_call">Thirrje emergjente</string>
     <string name="accessibility_settings">Cilësimet e aksesueshmërisë</string>
+    <string name="device_info">Informacioni i pajisjes</string>
+    <string name="device_information">Informacioni i pajisjes</string>
+    <string name="device_info_serial">Numri serial</string>
     <string name="setup_locale">Gjuha</string>
     <string name="sim_locale_changed">%1$s SIM u lidh</string>
+    <string name="setup_euicc">Konfigurimi i Esim</string>
     <string name="setup_sim_missing">Karta SIM mungon</string>
     <string name="sim_missing_summary" product="tablet">Ju nuk keni futur asnjë kartë SIM në tabletë. Për të mësuar si të fusni kartën SIM, lexoni udhëzimet që kanë ardhur me pajisjen tuaj.</string>
     <string name="sim_missing_summary" product="default">Ju nuk keni futur asnjë kartë SIM në telefon. Për të mësuar si të fusni kartën SIM, lexoni udhëzimet që kanë ardhur me pajisjen tuaj.</string>
@@ -25,10 +31,19 @@
     <string name="date_time_summary">Cakto zonën kohore dhe rregullo datën dhe orën nëse është e nevojshme</string>
     <string name="setup_current_date">Data aktuale</string>
     <string name="setup_current_time">Ora</string>
+    <string name="setup_datetime_section_date">Data</string>
+    <string name="setup_datetime_section_time">Koha</string>
+    <string name="setup_date_format">Formati</string>
+    <string name="date_format_day">Dita</string>
+    <string name="date_format_month">Muaji</string>
+    <string name="date_format_year">Viti</string>
+    <string name="setup_time_zone">Zona kohore</string>
+    <string name="setup_24_hour_format">Përdor formatin 24-orësh</string>
     <string name="intro_restore_title">Rikthe aplikacionet dhe të dhënat</string>
     <string name="intro_restore_subtitle">Nëse keni një kopje rezervë Seedvault nga <xliff:g id="name" example="LineageOS">%s</xliff:g> ose ndonjë OS tjetër, mund ta rivendosni këtu.</string>
     <string name="intro_restore_button">Rimerr nga kopja rezervë</string>
     <string name="setup_location">Shërbimet e vendndodhjes</string>
+    <string name="location_access_title">Përdor vendndodhjen</string>
     <string name="location_access_summary"><b> Lejo programe që kanë kërkuar lejen tënde</b> të përdorin informacionin mbi vendndodhjen tuaj. Kjo mund të përfshijë vendndodhjen tuaj aktuale dhe vendodhje tuajat të mëparshme.</string>
     <string name="location_agps_access_summary">Kur vendndodhja është aktive, <b>shkarko të dhënat e ndihmës satelitore nga interneti</b>, të cilat mund të përmirësojnë shumë performancën e nisjes së GPS-së.</string>
     <string name="update_recovery_title">Përditësoni rikuperimin e Lineage</string>

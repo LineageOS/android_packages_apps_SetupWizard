@@ -6,7 +6,9 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Vegvisar for oppsett</string>
+    <string name="cancel">Avbryt</string>
     <string name="next">Neste</string>
+    <string name="finish">Fullfør</string>
     <string name="skip">Hopp over</string>
     <string name="start">Start</string>
     <string name="done">Ferdig</string>
@@ -16,19 +18,37 @@
     <string name="setup_managed_profile_welcome_message">Set opp arbeidsprofilen din</string>
     <string name="emergency_call">Naudsamtale</string>
     <string name="accessibility_settings">Innstillingar for tilgjenge</string>
+    <string name="device_info">Info om eininga</string>
+    <string name="device_information">Informasjon om eininga</string>
+    <string name="device_info_serial">Serienummer</string>
     <string name="setup_locale">Språk</string>
     <string name="sim_locale_changed">Fann %1$s-SIM-kort</string>
+    <string name="setup_euicc">Set opp eSIM</string>
     <string name="setup_sim_missing">Manglar SIM-kort</string>
+    <string name="esim_support_summary">Set opp eit eSIM eller set inn eit SIM-kort. Les rettleiinga som følgde med eininga for å setja inn eit SIM-kort.</string>
     <string name="sim_missing_summary" product="tablet">Fann ikkje noko SIM-kort i nettbrettet. Les instruksane som fylgde med eininga for å setja inn eit kort.</string>
     <string name="sim_missing_summary" product="default">Fann ikkje noko SIM-kort i telefonen. Les instruksane som fylgde med eininga for å setja inn eit kort.</string>
+    <string name="sim_missing_skip_title">Hoppa over å setja opp SIM-kort?</string>
+    <string name="sim_missing_skip_message">Viss du hoppar over dette steget, vert du ikkje kopla til eit mobilnettverk før du set opp eit SIM-kort i Innstillingar.</string>
     <string name="setup_datetime">Dato og tid</string>
     <string name="date_time_summary">Vel tidssone og still inn dato og tid om det trengst</string>
     <string name="setup_current_date">Dato</string>
     <string name="setup_current_time">Klokkeslett</string>
+    <string name="setup_datetime_section_date">Dato</string>
+    <string name="setup_datetime_section_time">Tid</string>
+    <string name="setup_date_format">Format</string>
+    <string name="date_format_day">Dag</string>
+    <string name="date_format_month">Månad</string>
+    <string name="date_format_year">År</string>
+    <string name="setup_time_zone">Tidssone</string>
+    <string name="setup_24_hour_format">Bruk 24-timarsformat</string>
     <string name="intro_restore_title">Gjenopprett appar og data</string>
     <string name="intro_restore_subtitle">Om du har ein tryggingskopi i Seedvault frå <xliff:g id="name" example="LineageOS">%s</xliff:g> eller eit anna operativsystem, kan du gjenoppretta han her.</string>
     <string name="intro_restore_button">Gjenopprett frå tryggingskopi</string>
     <string name="setup_location">Posisjonstenester</string>
+    <string name="location_summary">Vel korleis eininga styrer posisjon</string>
+    <string name="location_access_title">Bruk posisjon</string>
+    <string name="location_agps_access_title">Betra posisjon</string>
     <string name="location_access_summary"><b>Gjev appar du har gjeve løyve</b> tilgang til posisjon. Dette kan gjelda noverande og tidlegare stadar.</string>
     <string name="location_agps_access_summary">Når posisjonstenester er på, kan du <b>lasta ned hjelpedata for satellittar frå internett</b>. Dette kan gjera GPS-oppstarten mykje raskare.</string>
     <string name="update_recovery_title">Oppdater Lineage Recovery</string>
@@ -38,17 +58,26 @@
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">LineageOS-funksjonar</string>
     <string name="services_pp_explanation">Desse tenestene utvidar kva eininga di kan gjera. Data vert brukt i samsvar med personvernreglane til <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
+    <string name="services_find_privacy_policy">Du kan lesa retningslinjene for personvern på ei anna eining ved å gå til:</string>
     <string name="services_help_improve_cm">Hjelp til med å gjera <xliff:g id="name" example="LineageOS">%s</xliff:g> betre</string>
     <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> ved å senda diagnose- og brukdata til <xliff:g id="name" example="LineageOS">%2$s</xliff:g> automatisk. Informasjonen kan ikkje brukast til å identifisera deg, men hjelper utviklarane med ting som batteritid, app-yting og nye <xliff:g id="name" example="LineageOS">%3$s</xliff:g>-funksjonar.</string>
+    <string name="services_metrics_title">Bidra med diagnostikkdata</string>
     <string name="services_os_nav_keys_label"><b>Bruk navigasjonsknappar på skjermen</b> i staden for fysiske knappar.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigasjon</string>
     <string name="navigation_summary">Vel korleis du vil navigera</string>
     <string name="gesture_navigation">Sveipnavigasjon</string>
     <string name="navbar_navigation">Navigasjon med tre knappar</string>
+    <string name="gesture_navigation_short">Rørsle</string>
+    <string name="navbar_navigation_short">3 knappar</string>
     <string name="hide_gesture_hint">Gøym navigasjonslina for sveip</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">Mørkt tema brukar svart bakgrunn for å spara straum på enkelte skjermar</string>
     <string name="dark">Mørkt</string>
     <string name="light">Lyst</string>
+    <string name="pure_black_theme">Bruk heilt svart bakgrunn</string>
+    <string name="theme_preview">Førehandsvising av tema</string>
+    <string name="swipe_up_to_go_home">Sveip opp for å gå til startskjermen</string>
+    <string name="tap_home_to_go_home">Trykk på navigasjonsikonet i midten for å gå til startskjermen</string>
+    <string name="press_center_to_go_home">Trykk på midtknappen for å gå til startskjermen</string>
 </resources>
