@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: Material Design Authors / Google LLC
      SPDX-License-Identifier: Apache-2.0
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
-    android:viewportWidth="24"
-    android:viewportHeight="24">
+    android:viewportWidth="48"
+    android:viewportHeight="48">
 
-    <path android:pathData="M0 0h24v24H0z" />
     <path
         android:fillColor="?android:colorControlNormal"
-        android:pathData="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99 .9 -1.99 2L3 19c0 1.1 .89 2 2 2h14c1.1 0
-2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z" />
+        android:pathData="M10 44C8.9 44 7.95867 43.6087 7.176 42.826C6.39333 42.0433 6.00133 41.1013 6 40V12C6 10.9 6.392 9.95867 7.176 9.176C7.96 8.39333 8.90133 8.00133 10 8H12V4H16V8H32V4H36V8H38C39.1 8 40.042 8.392 40.826 9.176C41.61 9.96 42.0013 10.9013 42 12V21.35C42 21.9167 41.808 22.392 41.424 22.776C41.04 23.16 40.5653 23.3513 40 23.35C39.4347 23.3487 38.96 23.1567 38.576 22.774C38.192 22.3913 38 21.9167 38 21.35V20H10V40H21.6C22.1667 40 22.642 40.192 23.026 40.576C23.41 40.96 23.6013 41.4347 23.6 42C23.5987 42.5653 23.4067 43.0407 23.024 43.426C22.6413 43.8113 22.1667 44.0027 21.6 44H10ZM28.926 43.076C26.9753 41.1253 26 38.7667 26 36C26 33.2333 26.9753 30.8753 28.926 28.926C30.8767 26.9767 33.2347 26.0013 36 26C38.7653 25.9987 41.124 26.974 43.076 28.926C45.028 30.878 46.0027 33.236 46 36C45.9973 38.764 45.022 41.1227 43.074 43.076C41.126 45.0293 38.768 46.004 36 46C33.232 45.996 30.874 45.0227 28.926 43.076ZM39.35 40.75L40.75 39.35L37 35.6V30H35V36.4L39.35 40.75Z" />
 </vector>
