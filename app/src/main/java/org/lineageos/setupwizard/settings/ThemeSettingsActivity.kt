@@ -50,6 +50,7 @@ class ThemeSettingsActivity : BaseSetupWizardActivity() {
                 if (checked) 1 else 0,
             )
         }
+        blackThemeCard.setOnClickListener { blackTheme.toggle() }
 
         modeGroup.check(if (isNight) R.id.mode_dark else R.id.mode_light)
         modeGroup.updateCheckedIcons(R.drawable.ic_check)
