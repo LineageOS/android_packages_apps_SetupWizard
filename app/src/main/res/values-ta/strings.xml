@@ -6,7 +6,9 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">அமைப்பு வழிகாட்டி</string>
+    <string name="cancel">விலக்கு</string>
     <string name="next">அடுத்து</string>
+    <string name="finish">முடி</string>
     <string name="skip">தவிர்க்க</string>
     <string name="start">தொடங்குக</string>
     <string name="done">முடிந்தது</string>
@@ -16,6 +18,9 @@
     <string name="setup_managed_profile_welcome_message">உமது பணித் தனியமைப்பை அமைக்க</string>
     <string name="emergency_call">நெருக்கடி அழைப்பு</string>
     <string name="accessibility_settings">அணுகல்தன்மை அமைப்புகள்</string>
+    <string name="device_info">கருவித்தகவல்</string>
+    <string name="device_information">கருவித்தகவல்</string>
+    <string name="device_info_serial">வரிசை எண்</string>
     <string name="setup_locale">மொழி</string>
     <string name="sim_locale_changed">%1$s SIM கண்டறியப்பட்டது</string>
     <string name="setup_sim_missing">SIM அட்டை காணவில்லை</string>
@@ -25,6 +30,11 @@
     <string name="date_time_summary">தேவைப்பட்டால் உமது நேர மண்டலத்தை அமைத்து, நடப்பு நாளையும், நேரத்தையும் சரிசெய்க</string>
     <string name="setup_current_date">நடப்பு நாள்</string>
     <string name="setup_current_time">நடப்பு நேரம்</string>
+    <string name="setup_datetime_section_date">தேதி</string>
+    <string name="setup_datetime_section_time">நேரம்</string>
+    <string name="date_format_day">நாள்</string>
+    <string name="date_format_month">மாதம்</string>
+    <string name="date_format_year">ஆண்டு</string>
     <string name="intro_restore_title">செயலிகளையும், தரவையும் மீட்டெடுக்க</string>
     <string name="intro_restore_subtitle">உம்மிடம் <xliff:g id="name" example="LineageOS">%s</xliff:g> அல்லது வேறு ஏதேனும் OS இலிருந்து Seedvault காப்புப்பிரதி இருந்தால், அதை இங்கே மீட்டெடுக்கலாம்.</string>
     <string name="intro_restore_button">காப்புப்பிரதியிலிருந்து மீட்டமைக்க</string>
