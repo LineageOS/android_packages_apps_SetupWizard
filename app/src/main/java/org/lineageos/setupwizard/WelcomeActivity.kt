@@ -12,6 +12,7 @@ import android.util.TypedValue
 import android.view.View
 import android.view.ViewGroup
 import android.view.ViewGroup.MarginLayoutParams
+import android.view.ViewTreeObserver
 import android.widget.TextView
 import androidx.activity.OnBackPressedCallback
 import androidx.core.view.updateLayoutParams
@@ -50,6 +51,7 @@ class WelcomeActivity : SubBaseActivity() {
             setupEmergencyCallButton()
             setupDeviceInfoButton()
             setupSkipButton()
+            fitBrandLogoToViewport()
         }
 
         findViewById<View>(R.id.start).setOnClickListener { onNextPressed() }
@@ -64,6 +66,29 @@ class WelcomeActivity : SubBaseActivity() {
             } else {
                 getString(R.string.setup_welcome_message, getString(R.string.os_name))
             }
+    }
+
+    private fun fitBrandLogoToViewport() {
+        val scrollView = glifLayout.scrollView ?: return
+        val logo = findViewById<View>(R.id.brand_logo) ?: return
+        val buttonRow = findViewById<View>(R.id.start).parent as? View ?: return
+        scrollView.viewTreeObserver.addOnPreDrawListener(
+            object : ViewTreeObserver.OnPreDrawListener {
+                override fun onPreDraw(): Boolean {
+                    scrollView.viewTreeObserver.removeOnPreDrawListener(this)
+                    val overflow = buttonRow.bottomInWindow() - scrollView.bottomInWindow()
+                    if (overflow <= 0) return true
+                    logo.updateLayoutParams { height = (logo.height - overflow).coerceAtLeast(0) }
+                    return false
+                }
+            }
+        )
+    }
+
+    private fun View.bottomInWindow(): Int {
+        val location = IntArray(2)
+        getLocationInWindow(location)
+        return location[1] + height
     }
 
     private fun MaterialButton.applyChipStyle(label: CharSequence) {
