@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b532b21_37537317",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-15T05:48:52Z",
+      "side": 1,
+      "message": "This makes SuW usable on devices like the Q25, P26 or in future devices like the Unihertz ones or the Brax ones",
+      "revId": "02497c865bab9c947dc65dead292e21ce4e2eec8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
