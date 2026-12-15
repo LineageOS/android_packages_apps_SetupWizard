@@ -16,6 +16,24 @@
       "message": "optimize: true is enforced/required for 17 QPR2",
       "revId": "ae12ff9d215a1305c1f893503726cf4750974833",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "110e2bcd_a5e2ab58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28798
+      },
+      "writtenOn": "2026-12-15T06:17:00Z",
+      "side": 1,
+      "message": "how is google SUW working?",
+      "parentUuid": "f132effd_8d2d3bca",
+      "revId": "ae12ff9d215a1305c1f893503726cf4750974833",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
