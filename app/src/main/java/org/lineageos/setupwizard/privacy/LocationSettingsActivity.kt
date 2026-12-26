@@ -10,8 +10,8 @@ import android.location.LocationManager
 import android.os.Bundle
 import android.os.Process
 import android.os.UserManager
-import android.provider.Settings
 import com.google.android.setupdesign.items.SwitchItem
+import lineageos.providers.LineageSettings
 import org.lineageos.setupwizard.R
 import org.lineageos.setupwizard.base.BaseSetupWizardActivity
 
@@ -58,9 +58,9 @@ class LocationSettingsActivity : BaseSetupWizardActivity() {
                 !locationAccess.isChecked,
             )
         }
-        Settings.Global.putInt(
+        LineageSettings.Global.putInt(
             contentResolver,
-            Settings.Global.ASSISTED_GPS_ENABLED,
+            LineageSettings.Global.ASSISTED_GPS_ENABLED,
             if (locationAgpsAccess.isChecked) 1 else 0,
         )
         super.onNextPressed()

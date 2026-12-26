@@ -12,8 +12,8 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemProperties
-import android.provider.Settings
 import android.util.Log
+import lineageos.providers.LineageSettings
 import org.lineageos.setupwizard.util.SetupWizardUtils
 
 val LOGV: Boolean = Log.isLoggable(SetupWizardApp.TAG, Log.VERBOSE)
@@ -60,7 +60,11 @@ class SetupWizardApp : Application() {
         if (SetupWizardUtils.hasGMS(this)) {
             SetupWizardUtils.disableHome(this)
             if (SetupWizardUtils.isOwner()) {
-                Settings.Global.putInt(contentResolver, Settings.Global.ASSISTED_GPS_ENABLED, 1)
+                LineageSettings.Global.putInt(
+                    contentResolver,
+                    LineageSettings.Global.ASSISTED_GPS_ENABLED,
+                    1,
+                )
             }
         }
     }
