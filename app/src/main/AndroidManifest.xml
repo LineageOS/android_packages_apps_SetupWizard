@@ -225,6 +225,18 @@
         </activity>
 
         <activity
+            android:name=".settings.ExtraButtonsActivity"
+            android:label="@string/activity_label_empty"
+            android:immersive="true"
+            android:exported="true"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.EXTRA_BUTTONS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
             android:name=".settings.LineageSettingsActivity"
             android:label="@string/activity_label_empty"
             android:configChanges="mcc|mnc"

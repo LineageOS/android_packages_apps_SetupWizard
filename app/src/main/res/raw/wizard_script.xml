@@ -294,6 +294,11 @@
     <WizardAction
         id="device_specific"
         wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.DEVICE_SPECIFIC;end">
+        <result wizard:action="extra_buttons" />
+    </WizardAction>
+    <WizardAction
+        id="extra_buttons"
+        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.EXTRA_BUTTONS;end">
         <result wizard:action="recovery_update" />
     </WizardAction>
     <WizardAction
