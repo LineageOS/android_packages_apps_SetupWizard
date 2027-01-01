@@ -58,11 +58,13 @@ class LocationSettingsActivity : BaseSetupWizardActivity() {
                 !locationAccess.isChecked,
             )
         }
-        LineageSettings.Global.putInt(
-            contentResolver,
-            LineageSettings.Global.ASSISTED_GPS_ENABLED,
-            if (locationAgpsAccess.isChecked) 1 else 0,
-        )
+        if (userManager.isMainUser) {
+            LineageSettings.Global.putInt(
+                contentResolver,
+                LineageSettings.Global.ASSISTED_GPS_ENABLED,
+                if (locationAgpsAccess.isChecked) 1 else 0,
+            )
+        }
         super.onNextPressed()
     }
 
