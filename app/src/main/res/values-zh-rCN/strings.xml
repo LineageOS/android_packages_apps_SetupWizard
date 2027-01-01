@@ -57,11 +57,11 @@
     <string name="update_recovery_setting">与操作系统一起更新 Lineage 恢复</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">LineageOS 功能</string>
-    <string name="services_pp_explanation">这些服务可帮助您扩展设备的功能。 数据将按照 <xliff:g id="name" example="LineageOS">%1$s</xliff:g>的隐私政策进行使用。</string>
+    <string name="services_pp_explanation">任何收集到的使用统计数据仅严格用于统计活跃设备数量，并按照 <xliff:g id="name" example="LineageOS">%1$s</xliff:g> 的隐私政策进行处理。</string>
     <string name="services_find_privacy_policy">您可以访问以下链接，在其他设备上阅读隐私政策：</string>
     <string name="services_help_improve_cm">帮助改进 <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> 通过自动发送诊断和使用数据给 <xliff:g id="name" example="LineageOS">%2$s</xliff:g>。这些信息不会被用于识别您的身份，而是用于帮助团队致力于诸如电池寿命、应用性能和新 <xliff:g id="name" example="LineageOS">%3$s</xliff:g> 功能。</string>
-    <string name="services_metrics_title">提供诊断数据</string>
+    <string name="services_metrics_label">通过自动向 <xliff:g id="name" example="LineageOS">%2$s</xliff:g> 发送匿名使用统计数据，以<xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g>。此信息无法用于识别您的身份，仅帮助我们统计有多少人在此设备上使用 <xliff:g id="name" example="LineageOS">%3$s</xliff:g>。</string>
+    <string name="services_metrics_title">发送匿名使用数据</string>
     <string name="services_os_nav_keys_label"><b>使用虚拟导航键</b>替代实体按键。</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">导航栏</string>

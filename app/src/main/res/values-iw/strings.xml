@@ -57,11 +57,8 @@
     <string name="update_recovery_setting">עדכון Recovery של Lineage יחד עם מערכת ההפעלה</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">תכונות LineageOS</string>
-    <string name="services_pp_explanation">שירותים אלו פועלים עבורך כדי להרחיב את יכולות ההתקן שלך.  הנתונים ישמשו בכפוף לתנאי הפרטיות המופיעים במדיניות הפרטיות של <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
     <string name="services_find_privacy_policy">אפשר לקרוא את מדיניות הפרטיות במכשיר אחר בכתובת:</string>
     <string name="services_help_improve_cm">עזרה בשיפור <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> על ידי שליחת נתוני אבחון ושימוש אוטומטית אל <xliff:g id="name" example="LineageOS">%2$s</xliff:g>. לא ניתן להשתמש במידע זה כדי לזהות אותך, המידע יעניק סיוע לצוותים העובדים על דברים כמו חיי סוללה, ביצועי יישומים ותכונות חדשות של <xliff:g id="name" example="LineageOS">%3$s</xliff:g>.</string>
-    <string name="services_metrics_title">שליחת נתוני אבחון</string>
     <string name="services_os_nav_keys_label"><b>השתמש במקשי הניווט במסך</b> במקום במקשים הפיזיים.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">ניווט</string>

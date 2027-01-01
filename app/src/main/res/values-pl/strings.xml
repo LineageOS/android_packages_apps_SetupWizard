@@ -57,11 +57,11 @@
     <string name="update_recovery_setting">Aktualizuj Lineage Recovery razem z aktualizacją systemu</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">Funkcje LineageOS</string>
-    <string name="services_pp_explanation">Te usługi są uruchomione w celu rozszerzenia możliwości twojego urządzenia. Dane będą używane zgodnie z polityką prywatności <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
+    <string name="services_pp_explanation">Wszelkie gromadzone dane statystyczne dotyczące użytkowania służą wyłącznie do zliczania aktywnych urządzeń i są przetwarzane zgodnie z polityką prywatności <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
     <string name="services_find_privacy_policy">Możesz zapoznać się z polityką prywatności na innym urządzeniu, odwiedzając stronę:</string>
     <string name="services_help_improve_cm">Pomóż ulepszyć <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Pomóż ulepszyć LineageOS">%1$s</xliff:g>, automatycznie wysyłając dane diagnostyczne oraz dotyczące użytkowania do <xliff:g id="name" example="LineageOS"> %2$s</xliff:g>. Informacje te nie mogą być wykorzystane do identyfikacji użytkownika i pomagają zespołom pracującym nad takimi kwestiami, jak żywotność baterii, wydajność aplikacji i nowe funkcje <xliff:g id="name" example="LineageOS">%3$s</xliff:g>.</string>
-    <string name="services_metrics_title">Przesyłaj dane diagnostyczne</string>
+    <string name="services_metrics_label"><xliff:g id="name" example="Pomóż ulepszyć LineageOS">%1$s</xliff:g> poprzez automatyczne wysyłanie anonimowych statystyk użytkowania do <xliff:g id="name" example="LineageOS">%2$s</xliff:g>. Informacje te nie pozwalają na identyfikację użytkownika i służą wyłącznie do śledzenia liczby osób korzystających z <xliff:g id="name" example="LineageOS">%3$s</xliff:g> na tym urządzeniu.</string>
+    <string name="services_metrics_title">Wysyłaj anonimowe statystyki użytkowania</string>
     <string name="services_os_nav_keys_label"><b>Użyj ekranowych przycisków nawigacyjnych</b> zamiast klawiszy sprzętowych.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Nawigacja w systemie</string>

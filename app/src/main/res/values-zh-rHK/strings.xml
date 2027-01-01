@@ -28,7 +28,6 @@
     <string name="location_access_summary">允許您許可的應用程式使用您的定位資訊。可能包括您目前和過去的位置。</string>
     <string name="location_agps_access_summary">當定位功能已開啟時，會從互聯網下載衛星輔助數據，這可以大大提升GPS啟動效能。</string>
     <string name="update_recovery_warning">Recovery 模式將於完成初始設定後更新。如想保留現有版本，請停用此功能。</string>
-    <string name="services_pp_explanation">這些服務旨在擴充您的裝置功能。相關資料將根據 <xliff:g id="name" example="LineageOS">%1$s</xliff:g> 的私隱政策使用。</string>
     <string name="services_find_privacy_policy">您可以在其他裝置上瀏覽以下網址以閱讀私隱政策：</string>
     <string name="services_help_improve_cm">協助改善 <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>使用虛擬按鍵</b>而非實體按鍵。</string>
